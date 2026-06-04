@@ -1,0 +1,29 @@
+{
+  "name": "openfetch-cli",
+  "version": "0.1.0",
+  "description": "NPM wrapper for the OpenFetch Python TUI & CLI",
+  "main": "bin/index.js",
+  "files": [
+    "bin",
+    "openfetch/**/*.py",
+    "pyproject.toml",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "openfetch": "bin/index.js"
+  },
+  "scripts": {
+    "postinstall": "node bin/postinstall.js"
+  },
+  "keywords": [
+    "noaa",
+    "weather",
+    "grib",
+    "fetcher",
+    "cli",
+    "tui"
+  ],
+  "author": "OpenFetch Contributors",
+  "license": "MIT"
+}

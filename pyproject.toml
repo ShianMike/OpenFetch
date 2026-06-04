@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "openfetch"
+version = "0.1.0"
+description = "A local-first interactive terminal app for fetching public datasets."
+authors = ["OpenFetch Contributors"]
+readme = "README.md"
+packages = [
+    { include = "openfetch" }
+]
+
+[tool.poetry.dependencies]
+python = ">=3.9"
+textual = ">=0.50.0,<1.0.0"
+typer = ">=0.9.0"
+rich = ">=13.0.0"
+fastapi = ">=0.100.0"
+pydantic = ">=2.0.0"
+httpx = ">=0.24.0"
+uvicorn = ">=0.22.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=7.0.0"
+ruff = ">=0.1.0"
+
+[tool.poetry.scripts]
+openfetch = "openfetch.cli.main:app"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
