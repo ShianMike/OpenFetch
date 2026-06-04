@@ -18,7 +18,11 @@ OpenFetch is public on GitHub at:
 https://github.com/ShianMike/OpenFetch
 ```
 
-The npm package metadata is ready as `openfetch-cli`, but registry install only works after publishing to npm. Until then, install from the GitHub repo or from a local checkout.
+OpenFetch is published on npm as `openfetch-cli`:
+
+```text
+https://www.npmjs.com/package/openfetch-cli
+```
 
 ## Requirements
 
@@ -51,9 +55,18 @@ On macOS/Linux, activate the virtual environment with:
 source .venv/bin/activate
 ```
 
-### npm Install From GitHub
+### npm Registry Install
 
 The npm wrapper creates a package-local Python virtual environment during `postinstall`, then installs OpenFetch into it.
+
+```bash
+npm install -g openfetch-cli
+openfetch
+```
+
+### npm Install From GitHub
+
+Use the GitHub install path when you want the latest repository version before a new npm release.
 
 ```bash
 npm install -g github:ShianMike/OpenFetch
@@ -66,15 +79,6 @@ openfetch
 git clone https://github.com/ShianMike/OpenFetch.git
 cd OpenFetch
 npm install -g .
-openfetch
-```
-
-### npm Registry Install
-
-Use this only after `openfetch-cli` is published to npm:
-
-```bash
-npm install -g openfetch-cli
 openfetch
 ```
 
